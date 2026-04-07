@@ -1,0 +1,2 @@
+# SusceptibilityForwardModeling
+magnetic susceptibility computational modeling
